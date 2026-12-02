@@ -1,2 +1,2 @@
 # Abuzmaki-Gaming.github.io
-gaming zone site
+A large gaming zone 
